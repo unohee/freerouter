@@ -33,6 +33,7 @@ _18 free, chat-capable models (prompt + completion priced at $0). Auto-generated
 | Model ID | Context |
 |----------|---------|
 | `prime-intellect/intellect-4:free` | 1,048,576 |
+| `particle-ai/particle-1:free` | 1,048,576 |
 | `~z-ai/glm-latest:free` | 1,048,576 |
 | `z-ai/glm-5.3:free` | 1,048,576 |
 | `scaledown/toolcall:free` | 1,000,000 |
@@ -45,7 +46,6 @@ _18 free, chat-capable models (prompt + completion priced at $0). Auto-generated
 | `google/gemma-4-26b-a4b-it:free` | 262,144 |
 | `google/gemma-4-31b-it:free` | 262,144 |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256,000 |
-| `scaledown/toolcall-fast:free` | 100,000 |
 | `google/lyria-4` | 1,048,576 |
 | `google/lyria-3-pro-preview` | 1,048,576 |
 | `google/lyria-3-clip-preview` | 1,048,576 |
